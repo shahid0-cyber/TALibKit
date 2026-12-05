@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "TALibKit",
-            url: "https://github.com/shahid0-cyber/TALibKit/releases/download/v0.8.3/TALibKit.xcframework.zip",
-            checksum: "7fc3cfb613ecb17c06d4d7f13380ce504d1a09444400c11abdf7c1098ba68250"
+            url: "https://github.com/shahid0-cyber/TALibKit/releases/download/v0.8.4/TALibKit.xcframework.zip",
+            checksum: "c5c7975f84cabe3773c4f073cf6d83a4585721e5ec19e43daaf8a87fba3e4ec8"
         )
     ]
 )
